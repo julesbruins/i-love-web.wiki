@@ -43,3 +43,23 @@ Vandaag heb ik mijn hele CSS opnieuw geschreven. Ik ben nu wel mobile first bego
 
 
 ### FRI 18/10/2024
+Vandaag hebben we code reviews gehad. Verder heb ik mijn hamburger-menu gefixt, yay! 
+
+uitbreiding checklist code review:
+* Bekijk of de website gebruik maakt van <a> en/of <button>. Wordt het juiste HTML-element gebruikt voor links naar andere pagina's of externe bronnen? Tip: bekijk nog eens de workshop [user-experience-van-html](https://github.com/fdnd-task/all-human-accessible-website/blob/main/docs/user-experience-van-html.md#links). Maak zo nodig hier een issue voor aan.
+* Bekijk de HTML waarin afbeeldingen zijn opgenomen. Controleer of het juiste gebruik van het alt-attribuut wordt toegepast bij de <img> tags. Beantwoord daarvoor de volgende vragen: Heeft elke afbeelding een alt-attribuut? Is de tekst in het alt-attribuut beschrijvend en passend bij de context van de afbeelding? Zou je een andere tekst voor het alt-attribuut kiezen? Waarom wel of niet? Maak zo nodig hier een issue voor aan.
+* Bekijk of <input> tags worden gebruikt. Controleer of de labels correct zijn gekoppeld aan de invoervelden. Beantwoord de volgende vragen: Heeft elk inputveld een gekoppeld <label> element? Kun je op het label klikken om het invoerveld te selecteren? Maak zo nodig hier een issue voor aan.
+* Laat de heading structuur van de homepagina voorlezen door een tool. Je kan hiervoor een screenreader gebruiken of een browser extensie. Controleer of de heading levels correct zijn gebruikt. De volgende vragen kunnen je daarbij helpen: Is er een logische volgorde van de heading levels (`<h1>, <h2>, <h3>`, etc.)? Is er maar één `<h1>` op de pagina? Volgen de headings elkaar logisch op (bijvoorbeeld geen overslaan van `<h2>` naar `<h4>`)? Maak zo nodig hier een issue voor aan.
+* Test of de HTML goed is door een HTML validator check te doen op de W3C website: https://validator.w3.org/. Schrijf een issue als er in de test problemen naar voren zijn gekomen.
+* Bekijk alle HTML. Let met name op de Content sectioning, zijn de juiste elementen gebruikt voor de content van de pagina zoals een `<main>, <header>, <footer>, <h1>-<h6>`? Maak zo nodig hier een issue voor aan.
+
+Ik heb gezocht in de html met de Command F functie of er iets ontbrak, of alle elementen klopten etc. Ik heb het gecontroleerd en wanneer fout, verbeterd!
+
+
+### MON 21/10/2024
+Vandaag hebben we een workshop gehad over kleurcontrast. Link naar [mijn kleurcontrast](https://github.com/julesbruins/all-human-accessible-website/issues/3) controle op de site.
+Ook heb ik de kleine probleempjes in mijn code opgelost en ben ik al een heel eind met responsiveness gekomen.
+
+* Ik heb geleerd over de verschillende manieren van tekst in een afbeelding en hoe je dit in css doet.
+* Ik heb geleerd dat je niet alleen met kleuren iets duidelijk moet maken. (energielabel voorbeeld)
+* Ik heb de verschillende soorten kleurcontrasten geleerd.
