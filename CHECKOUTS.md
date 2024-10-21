@@ -60,6 +60,6 @@ Ik heb gezocht in de html met de Command F functie of er iets ontbrak, of alle e
 Vandaag hebben we een workshop gehad over kleurcontrast. Link naar [mijn kleurcontrast](https://github.com/julesbruins/all-human-accessible-website/issues/3) controle op de site.
 Ook heb ik de kleine probleempjes in mijn code opgelost en ben ik al een heel eind met responsiveness gekomen.
 
-* Ik heb geleerd over de verschillende manieren van tekst in een afbeelding en hoe je dit in css doet.
+* Ik heb geleerd over de verschillende manieren van tekst in een afbeelding en hoe je dit in css doet. [(handige link)](https://www.smashingmagazine.com/2023/08/designing-accessible-text-over-images-part1/)
 * Ik heb geleerd dat je niet alleen met kleuren iets duidelijk moet maken. (energielabel voorbeeld)
 * Ik heb de verschillende soorten kleurcontrasten geleerd.
