@@ -63,3 +63,27 @@ Ook heb ik de kleine probleempjes in mijn code opgelost en ben ik al een heel ei
 * Ik heb geleerd over de verschillende manieren van tekst in een afbeelding en hoe je dit in css doet. [(handige link)](https://www.smashingmagazine.com/2023/08/designing-accessible-text-over-images-part1/)
 * Ik heb geleerd dat je niet alleen met kleuren iets duidelijk moet maken. (energielabel voorbeeld)
 * Ik heb de verschillende soorten kleurcontrasten geleerd.
+
+
+### TUE 22/10/2024
+De les viel vandaag uit. 
+Ik heb wel heel erg veel aan mijn responsive design gedaan. 
+
+
+### WED 23/10/2024
+Schrijf 3 dingen die je vandaag hebt gedaan.
+* Ik heb de READ.me geschreven. 
+* Ik heb mijn navigatie op grotere schermen laten werken.
+* Ik heb de afstand van tekst tot de details link overal evengroot gemaakt. 
+
+Beschrijf 2 verbeteringen die je in je Readme hebt gemaakt t.o.v. de vorige keer.
+* Ik ben specifieker geweest met wat ik vanuit school heb toegepast op het project.
+* Ik heb beter uitgelegd wat ik heb gedaan. 
+
+
+Schrijf 1 ding dat je anders aan gaat pakken tijdens de komende Sprint Review. 
+* Het korter houden. 
+
+
+### TUE 25/10/2024
+Vrij voor de sprint review. Deze hadden wij op vrijdag dus ik heb nog wat laatste dingen aan mijn site veranderd.
