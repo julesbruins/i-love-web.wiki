@@ -87,3 +87,25 @@ Schrijf 1 ding dat je anders aan gaat pakken tijdens de komende Sprint Review.
 
 ### TUE 25/10/2024
 Vrij voor de sprint review. Deze hadden wij op vrijdag dus ik heb nog wat laatste dingen aan mijn site veranderd.
+
+
+# **CHECKOUTS S4**
+
+
+### MON 11/11/2024
+Documenteer wat je vandaag gedaan hebt. Link naar voorbeelden en bronnen.
+* Vandaag zijn we aan de slag gegaan met het maken van een sitemap en Wireframe
+
+Schrijf drie dingen op die je geleerd hebt.
+* 
+* 
+* 
+
+Hoe ga je met het team de teamopdracht aanpakken?
+
+waar ga je afspraken bijhouden?
+
+links:
+* [Studio Dumbar / Transavia](https://studiodumbar.com/work/transavia)
+* [Decathlon styling site](https://zeroheight.com/726f8c765/p/85c5a1-colors/b/02439b)
+* [Spotify styling site](https://spotify.design/)
