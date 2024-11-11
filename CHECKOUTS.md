@@ -94,18 +94,15 @@ Vrij voor de sprint review. Deze hadden wij op vrijdag dus ik heb nog wat laatst
 
 ### MON 11/11/2024
 Documenteer wat je vandaag gedaan hebt. Link naar voorbeelden en bronnen.
-* Vandaag zijn we aan de slag gegaan met het maken van een sitemap en Wireframe
-
-Schrijf drie dingen op die je geleerd hebt.
-* 
-* 
-* 
-
-Hoe ga je met het team de teamopdracht aanpakken?
-
-waar ga je afspraken bijhouden?
+Vandaag zijn we aan de slag gegaan met het maken van een sitemap en Wireframe. Daarna hebben we de workshop gedaan over styleguides. 
 
 links:
 * [Studio Dumbar / Transavia](https://studiodumbar.com/work/transavia)
 * [Decathlon styling site](https://zeroheight.com/726f8c765/p/85c5a1-colors/b/02439b)
 * [Spotify styling site](https://spotify.design/)
+
+Schrijf drie dingen op die je geleerd hebt.
+* Ik heb geleerd waarin een huisstijl zicht uit.
+* Ik heb geleerd met een styleguide te werken. 
+* Ik heb geleerd een interface inventory te gebruiken.
+
