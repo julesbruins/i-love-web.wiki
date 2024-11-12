@@ -106,3 +106,13 @@ Schrijf drie dingen op die je geleerd hebt.
 * Ik heb geleerd met een styleguide te werken. 
 * Ik heb geleerd een interface inventory te gebruiken.
 
+
+### TUE 12/11/2024
+Vandaag heb ik de FIGMA workshop gevolgd. We moesten drie verschillende ontwerpen maken voor een site. Het is handig om te spelen met kleur, typografie en posities van elementen. Tip voor mezelf doe meer met afbeeldingen en curves op achtergronden etc. 
+* [INSPO website ](https://www.lapa.ninja)
+* [FIGMA ontwerpen](https://www.figma.com/design/7C2yoduOJxfYajolT7uaev/Workshop-(Copy)?node-id=1401-827&t=c6KGHV31IGi5bE29-1)
+
+Verder heb ik thuis nog gewerkt aan mijn breakdown schets voor de detailpagina die ik moet maken, heb ik issues aangemaakt voor de dingen die ik nog wil aanpassen op de landingspagina en heb ik tot slot een mobile ontwerp voor de detail pagina in Figma gemaakt. 
+* [FIGMA mobile ontwerp](https://www.figma.com/design/NXpztVGWIw3ZWSOZ3ufzkh/events-ontwerpen?t=tpyzE9YPbtJen2NM-1)
+* [breakdown schets detailpagina](https://github.com/julesbruins/i-love-web/issues/1)
+
