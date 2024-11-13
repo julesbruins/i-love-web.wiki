@@ -116,3 +116,13 @@ Verder heb ik thuis nog gewerkt aan mijn breakdown schets voor de detailpagina d
 * [FIGMA mobile ontwerp](https://www.figma.com/design/NXpztVGWIw3ZWSOZ3ufzkh/events-ontwerpen?t=tpyzE9YPbtJen2NM-1)
 * [breakdown schets detailpagina](https://github.com/julesbruins/i-love-web/issues/1)
 
+
+### WED 13/11/2024
+Documenteer wat je vandaag gedaan hebt. Voeg links toe naar voorbeelden en bronnen.
+
+Schrijf drie dingen op die je geleerd hebt.
+
+Hoe ga je nieuwe CSS code in de gemeenschappelijke en in je eigen code verwerken?
+
+Waar ga je je afspraken met je teamgenoten documenteren?
+
