@@ -93,7 +93,6 @@ Vrij voor de sprint review. Deze hadden wij op vrijdag dus ik heb nog wat laatst
 
 
 ### MON 11/11/2024
-Documenteer wat je vandaag gedaan hebt. Link naar voorbeelden en bronnen.
 Vandaag zijn we aan de slag gegaan met het maken van een sitemap en Wireframe. Daarna hebben we de workshop gedaan over styleguides. 
 
 links:
@@ -118,11 +117,18 @@ Verder heb ik thuis nog gewerkt aan mijn breakdown schets voor de detailpagina d
 
 
 ### WED 13/11/2024
-Documenteer wat je vandaag gedaan hebt. Voeg links toe naar voorbeelden en bronnen.
+Ik heb de workshop stylesheets for styleguides gedaan. Wij hebben 3 sites geïnspecteerd. Ook hebben we onze gezamenlijke stylesheet gemaakt. Verder heb ik zelf nog de html geschreven voor de detailpagina en de nieuwe css toegepast op de landingspagina en hier wat dingen aangepast.
+links:
+* [workshop bewijs](https://github.com/julesbruins/i-love-web/issues/2)
+* [stylesheet gezamenlijk css gemaakt](https://github.com/julesbruins/look-and-feel-styleguide/blob/main/dda-gezamenlijk.css)
+* [gezamenlijke deel eigen site toegepast](https://github.com/julesbruins/look-and-feel-corporate-identity/commit/377032869ce2a7dc57b0817d763a97fdd76fa2d4)
 
 Schrijf drie dingen op die je geleerd hebt.
+* Ik heb geleerd custom properties te maken en gebruiken.
+* Ik heb geleerd dat je nooit de :root moet gebruiken.
+* Ik heb geleerd hoe specificty werkt.
 
-Hoe ga je nieuwe CSS code in de gemeenschappelijke en in je eigen code verwerken?
+Hoe ik mijn nieuwe CSS code in de gemeenschappelijke en in mijn eigen code ga verwerken is als volgt. Ik laad beide pagina's in in mijn html en pas alleen mijn eigen persoonlijke css aan. Ik zet mijn eigen stylesheet onderaan zodat die nog wel de gemeenschappelijke css overschrijft.
 
-Waar ga je je afspraken met je teamgenoten documenteren?
+Afspraken met teamgenoten houden we bij via teams.
 
