@@ -132,3 +132,18 @@ Hoe ik mijn nieuwe CSS code in de gemeenschappelijke en in mijn eigen code ga ve
 
 Afspraken met teamgenoten houden we bij via teams.
 
+
+### THU 14/11/2024
+Gewerkt aan een aantal issues die ik heb aangemaakt.
+
+
+### FRI 15/11/2024
+afwezig ivm stakingen
+
+
+### MON 18/11/2024
+Documenteer wat je vandaag gedaan hebt.
+
+schrijf drie dingen op die je geleerd hebt.
+
+schrijf op wat je nu gaat doen.
