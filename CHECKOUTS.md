@@ -142,8 +142,21 @@ afwezig ivm stakingen
 
 
 ### MON 18/11/2024
-Documenteer wat je vandaag gedaan hebt.
+Vandaag hebben we de workshop typografie en em gedaan. Ook heb ik nog aan een aantal issues gewerkt. Het whiteboard was al uitgewist...
 
-schrijf drie dingen op die je geleerd hebt.
+Schrijf drie dingen op die je geleerd hebt.
+* Het verschil tussen EM en REM.
+* Het verschil tussen serif en sans-serif.
+* Een eigen font te maken.
 
-schrijf op wat je nu gaat doen.
+Ik ga nu werken aan de laatste dingen voor nu op de landingspagina en beginnen/verder met de detailpagina.
+
+
+### TUE 19/11/2024
+Vandaag ben ik aan de slag gegaan met de CSS challenge fonts en font-properties.
+Handige links om te onthouden:
+* [calc](https://developer.mozilla.org/en-US/docs/Web/CSS/calc)
+* [translate](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate)
+* [transform](https://developer.mozilla.org/en-US/docs/Web/CSS/transform)
+* [text-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/text-shadow)
+* [font-display](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display)
