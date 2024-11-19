@@ -160,3 +160,4 @@ Handige links om te onthouden:
 * [transform](https://developer.mozilla.org/en-US/docs/Web/CSS/transform)
 * [text-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/text-shadow)
 * [font-display](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display)
+[KIJK DEZE REPO TERUG ](https://github.com/julesbruins/css-challenge-typografie)
