@@ -87,4 +87,4 @@ De 3 dingen die ik geleerd hebt over CSS zijn de volgende:
 
 [link bewijs workshop](https://github.com/julesbruins/i-love-web/issues/3)
 
-Ik kan een email input gebruiken. Ik kan styling gebruiken met placeholders. Ik kan tent input gebruiken etc.
+Ik kan een email input gebruiken. Ik kan styling gebruiken met placeholders. Ik kan text input gebruiken etc.
