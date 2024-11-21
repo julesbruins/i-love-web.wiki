@@ -68,3 +68,23 @@ Handige links om te onthouden:
 * [font-display](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display)
 
 [KIJK DEZE REPO TERUG ](https://github.com/julesbruins/css-challenge-typografie)
+
+
+### WED 19/11/2024
+Beschrijf 3 dingen die je geleerd hebt over HTML, en link naar goede bronnen.
+
+De 3 dingen die ik heb geleerd in HTML zijn de volgende:
+* Er moet een label om een form heen voor toegankelijkheid.
+* Er zijn ontzettend veel verschillende input types.
+* Een span helpt met het stylen.
+
+[link bewijs workshop](https://github.com/julesbruins/i-love-web/issues/3)
+
+De 3 dingen die ik geleerd hebt over CSS zijn de volgende:
+* Er zijn veel verschillende styling methods.
+* Ik heb geleerd wat een place Holder is. 
+* Ik heb verschillende pseudo classes gezien.
+
+[link bewijs workshop](https://github.com/julesbruins/i-love-web/issues/3)
+
+Ik kan een email input gebruiken. Ik kan styling gebruiken met placeholders. Ik kan tent input gebruiken etc.
