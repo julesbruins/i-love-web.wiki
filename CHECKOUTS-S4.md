@@ -90,3 +90,8 @@ De 3 dingen die ik geleerd hebt over CSS zijn de volgende:
 Ik kan een email input gebruiken. Ik kan styling gebruiken met placeholders. Ik kan text input gebruiken etc.
 * [MDN input](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)
 * [MDN css input](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#css)
+
+
+### TUE 27/11/2024
+Sprint review gehad en nog even kijken naar dit filmpje als feedback op de formulieren.
+https://www.youtube.com/watch?v=he8wuV880Fc
