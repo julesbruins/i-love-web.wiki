@@ -1,1 +1,8 @@
-X
+### MON 02/12/2024
+
+Ik heb vandaag de workshop "User Interface Design" gevolgd. Ik heb bedacht dat ik de filter wil uitklappen met JS. Ik heb hiervoor de [user story](https://github.com/julesbruins/fix-the-flow-interactive-website/issues/25) geschreven en wireflows geschetst. Ook ben ik begonnen aan de [dropdown](16dfa2bc377a59ef8f723be29c1d00cf3b358da5) in CSS en heb ik de [:hover](6104a341dfbfca83a9f402f66a718e46f8650091) toegepast. Ik moet nog even een begin hebben en hulp hierbij over de Javascript en breakdown.
+ 
+Ik heb nog niet de tijd gehad om naar de JS Fundamentels te kijken.
+
+[Link opdracht filmpje](https://medium.com/@WeAreFantasy/tinder-6dfca630ad53)
+[Link naar opdrachten tijdens workshop](https://github.com/julesbruins/fix-the-flow-interactive-website/issues/5)
