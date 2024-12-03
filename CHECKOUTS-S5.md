@@ -6,3 +6,7 @@ Ik heb de eerste 2 JS fundamentels gemaakt.
 
 [Link opdracht filmpje](https://medium.com/@WeAreFantasy/tinder-6dfca630ad53)
 [Link naar opdrachten tijdens workshop](https://github.com/julesbruins/fix-the-flow-interactive-website/issues/5)
+
+
+### TUE 03/12/2024
+Vandaag heb ik de CSS grid gevolgd en heb ik verder gewerkt tot de 7e les van JS fundamentels. Ik vind het best ingewikkeld. 
