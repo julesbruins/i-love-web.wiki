@@ -10,3 +10,10 @@ Ik heb de eerste 2 JS fundamentels gemaakt.
 
 ### TUE 03/12/2024
 Vandaag heb ik de CSS grid gevolgd en heb ik verder gewerkt tot de 7e les van JS fundamentels. Ik vind het best ingewikkeld. 
+
+
+### WED 04/12/2024
+De Console, het 3 stappenplan, en van Comments naar Code. Ik heb alle comments in mijn javascript al uitgeschreven.
+
+
+Ik ben nu bij les 7 van de JS Fundamentals en in de vorige les heb ik geleerd over strings. Dit is een text of set karakters, wat een naam, stad etc bijvoorbeeld representeren. Je schrijft deze altijd tussen "".
