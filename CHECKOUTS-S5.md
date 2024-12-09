@@ -30,6 +30,6 @@ Geen checkout gehad, maar vandaag hadden we code review.
 ### MON 09/12/2024
 Ik ben bezig met het 5e van de 10 experimenten van de deeltaak 'UI events'.
 
-Bij welk gedragscriterium past deze deeltaak en wat moet je nog doen om het te kunnen toevoegen aan Portflow?
+Het past bij gedragscriteria 1.1.1, 1.1.2 & 1.1.3. Want voor de opdracht volg je de development-lifecycle, maak je gebruik van principes en standaarden, een test je of het werkt en vraag je om feedback. 
 
 Ik kan als UI events voor de opdracht gever voornamelijk click toepassen. Verder wordt het wat lastiger.
