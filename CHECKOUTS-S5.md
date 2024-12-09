@@ -17,3 +17,19 @@ De Console, het 3 stappenplan, en van Comments naar Code. Ik heb alle comments i
 
 
 Ik ben nu bij les 7 van de JS Fundamentals en in de vorige les heb ik geleerd over strings. Dit is een text of set karakters, wat een naam, stad etc bijvoorbeeld representeren. Je schrijft deze altijd tussen "".
+
+
+### THU 05/12/2024
+Ik heb een beetje verder gefröbeld aan mijn site.
+
+
+### FRI 06/12/2024
+Geen checkout gehad, maar vandaag hadden we code review.
+
+
+### MON 09/12/2024
+Ik ben bezig met het 5e van de 10 experimenten van de deeltaak 'UI events'.
+
+Bij welk gedragscriterium past deze deeltaak en wat moet je nog doen om het te kunnen toevoegen aan Portflow?
+
+Ik kan als UI events voor de opdracht gever voornamelijk click toepassen. Verder wordt het wat lastiger.
