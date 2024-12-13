@@ -40,10 +40,8 @@ JS challenge gevolgd over view transitions, deze werkt alleen niet en Justus wis
 
 
 ### WED 11/12/2024
-Wat heb je vandaag geleerd over HTML? Wat over CSS? En wat over JS?
+Ik heb geleerd dat je in de HTML iets required kan maken, met fieldset:has(:user-invalid) kan je die melding stylen in CSS.
 
+Ik ga de interactie proberen werkend te laten maken.
 
-Wat ga je voor vrijdag nog toevoegen aan je micro-interactie voor de opdrachtgever?
-
-
-Welke functionaliteit wil je vrijdag laten testen?
+Of het duidelijk is dat die open en dicht kan en dat je ze kan aanvinken.
