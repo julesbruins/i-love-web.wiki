@@ -45,3 +45,4 @@ Ik heb geleerd dat je in de HTML iets required kan maken, met fieldset:has(:user
 Ik ga de interactie proberen werkend te laten maken.
 
 Of het duidelijk is dat die open en dicht kan en dat je ze kan aanvinken.
+[handige link checkbox styling](https://gerireid.com/forms.html#checkboxes)
