@@ -33,3 +33,17 @@ Ik ben bezig met het 5e van de 10 experimenten van de deeltaak 'UI events'.
 Het past bij gedragscriteria 1.1.1, 1.1.2 & 1.1.3. Want voor de opdracht volg je de development-lifecycle, maak je gebruik van principes en standaarden, een test je of het werkt en vraag je om feedback. 
 
 Ik kan als UI events voor de opdracht gever voornamelijk click toepassen. Verder wordt het wat lastiger.
+
+
+### TUE 10/12/2024
+JS challenge gevolgd over view transitions, deze werkt alleen niet en Justus wist ook niet waarom niet.
+
+
+### WED 11/12/2024
+Wat heb je vandaag geleerd over HTML? Wat over CSS? En wat over JS?
+
+
+Wat ga je voor vrijdag nog toevoegen aan je micro-interactie voor de opdrachtgever?
+
+
+Welke functionaliteit wil je vrijdag laten testen?
