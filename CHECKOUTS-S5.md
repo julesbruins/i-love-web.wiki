@@ -46,3 +46,11 @@ Ik ga de interactie proberen werkend te laten maken.
 
 Of het duidelijk is dat die open en dicht kan en dat je ze kan aanvinken.
 [handige link checkbox styling](https://gerireid.com/forms.html#checkboxes)
+
+
+### MON 16/12/2024
+Hoe zorg je voor een overzichtelijke ervaring voor de gebruiker?
+Wat is de functie van een label en is deze essentieel?
+Is er sprake van feedback en feeedforward?
+
+Ik wil bij de sprint review mijn animatie laten zien.
